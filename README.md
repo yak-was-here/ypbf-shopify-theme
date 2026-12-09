@@ -4,7 +4,7 @@
 
 YourPbFriend was an industry-leading online paintball retailer with a focus on the first paintball trade-in program. I developed the frontend of the web store, including adding features, creating product galleries, and developing a trade-in web application system.
 
-[Read more...](https://www.isaacyakl.com/work/yourpbfriend)
+[Read more...](https://www.yak-was-here.com/work/yourpbfriend)
 
 ## Changelog:
 
